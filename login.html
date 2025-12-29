@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login | Fashion Dress Shop</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+<div class="login-box">
+  <h2>Login</h2>
+
+  <input type="text" id="username" placeholder="Username">
+  <input type="password" id="password" placeholder="Password">
+
+  <button onclick="login()">Login</button>
+
+  <p class="link">
+    New user? <a href="#" onclick="showRegister()">Create New Account</a>
+  </p>
+
+  <p id="msg"></p>
+</div>
+
+<!-- Register Box -->
+<div class="login-box" id="registerBox" style="display:none;">
+  <h2>Create Account</h2>
+
+  <input type="text" id="newUser" placeholder="New Username">
+  <input type="password" id="newPass" placeholder="New Password">
+
+  <button onclick="register()">Register</button>
+
+  <p class="link">
+    Already have an account? <a href="#" onclick="showLogin()">Login</a>
+  </p>
+
+  <p id="regMsg"></p>
+</div>
+
+<script src="login.js"></script>
+</body>
+</html>
